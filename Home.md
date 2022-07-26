@@ -58,7 +58,9 @@ There is also a console command, /cronmc, with the following options:
 * cronmc list - list currently scheduled and running tasks
 
 ## Configuring cronmc-server.toml
-### startOnServerStart : boolean
+### variable : type : default
+
+### startOnServerStart : boolean : true
 If true, will attempt to start the scheduling automatically on server start. If false, scheduling will not start automatically (i.e. you would need to run 'cronmc start')
 
 ### cronTimeZone : string
@@ -73,7 +75,7 @@ Only players with this permission level or higher should see console output from
 ### schedules : array of strings
 An array of the schedules you want to run
 
-# Licensing
+## Licensing
 cron4j is licensed under the LGPL and is available at [the cron4j project website](https://www.sauronsoftware.it/projects/cron4j/).
 
 All code developed by me is licensed under the MIT license.
