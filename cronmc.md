@@ -59,7 +59,7 @@ There is also a console command, /cronmc, with the following options:
 * cronmc settz - set the TimeZone you want scheduling to be run in ([uses Java TimeZone Ids](https://docs.oracle.com/middleware/1221/wcs/tag-ref/MISC/TimeZones.html))
 * cronmc list - list currently scheduled and running tasks
 
-### Configuring cronmc-server.toml
+# Configuring cronmc-server.toml
 ## startOnServerStart : boolean
 If true, will attempt to start the scheduling automatically on server start. If false, scheduling will not start automatically (i.e. you would need to run 'cronmc start')
 
