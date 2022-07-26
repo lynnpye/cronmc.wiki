@@ -59,6 +59,21 @@ There is also a console command, /cronmc, with the following options:
 * cronmc settz - set the TimeZone you want scheduling to be run in ([uses Java TimeZone Ids](https://docs.oracle.com/middleware/1221/wcs/tag-ref/MISC/TimeZones.html))
 * cronmc list - list currently scheduled and running tasks
 
+### Configuring cronmc-server.toml
+## startOnServerStart : boolean
+If true, will attempt to start the scheduling automatically on server start. If false, scheduling will not start automatically (i.e. you would need to run 'cronmc start')
+
+## cronTimeZone : string
+A Java TimeZone Id where you want the scheduling to run. i.e. if the server is in one timezone, but you want your "6 AM" cron event to fire in your timezone, then you could specify your timezone here.
+
+## outputToConsole : boolean
+If true, additional cronmc chatter will be sent to the console and to any players with appropriate permission to see them, which leads to...
+
+## consoleMessageMinPermissionLevel : int
+Only players with this permission level or higher should see console output from cronmc. [Minecraft permission levels explained.](https://minecraft.fandom.com/wiki/Permission_level)
+
+## schedules : array of strings
+An array of the schedules you want to run
 
 ## Licensing
 cron4j is licensed under the LGPL and is available at [the cron4j project website](https://www.sauronsoftware.it/projects/cron4j/).
