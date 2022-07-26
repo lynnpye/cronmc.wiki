@@ -1,5 +1,3 @@
-# cronmc
-
 ## What It Is
 cronmc attempts to provide a 'cron'-like capability for your Minecraft server, allowing you to schedule various activities to occur automatically.
 
